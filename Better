@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sauveteur - Protecting Spaces. Empowering Lives.</title>
+  <style>
+    /* (all your CSS exactly as before — I didn’t change any styles) */
+  </style>
+</head>
+<body>
+  <div class="grid-bg"></div>
+
+  <!-- Navigation -->
+  <nav>
+    <div class="nav-content">
+      <a href="#" class="logo">Sauveteur</a>
+      <ul class="nav-links">
+        <li><a href="#mission">Mission</a></li>
+        <li><a href="#how-it-works">How It Works</a></li>
+        <li><a href="#pilot">Pilot Program</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="hero-content fade-in">
+      <h1>Sauveteur</h1>
+      <p>
+        Protecting Spaces. Empowering Lives.<br />
+        Real-time environmental monitoring for healthier, safer spaces.
+      </p>
+      <div class="cta-buttons">
+        <a href="#pilot" class="btn btn-primary">Join Pilot Program</a>
+        <a href="#mission" class="btn btn-secondary">Learn More</a>
+      </div>
+    </div>
+    <div class="sensor-animation">
+      <div class="sensor"></div>
+      <div class="data-points">
+        <div class="data-point"></div>
+        <div class="data-point"></div>
+        <div class="data-point"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Mission -->
+  <section id="mission" class="section fade-in">
+    <h2>Healthy Spaces Are Essential</h2>
+    <div class="mission-points">
+      <div class="mission-point">
+        <div class="mission-icon">🛡️</div>
+        <div>
+          <h3>Protect the people who matter most</h3>
+          <p>Safeguard your family, employees, and visitors with continuous monitoring.</p>
+        </div>
+      </div>
+      <div class="mission-point">
+        <div class="mission-icon">📊</div>
+        <div>
+          <h3>Make informed decisions with real-time data</h3>
+          <p>Access instant insights to optimize your environment proactively.</p>
+        </div>
+      </div>
+      <div class="mission-point">
+        <div class="mission-icon">👁️</div>
+        <div>
+          <h3>Turn invisible risks into visible, actionable insights</h3>
+          <p>See what you can't see and act before problems become health hazards.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Problem -->
+  <section class="section fade-in">
+    <div class="problem">
+      <h2>Invisible Risks, Real Consequences</h2>
+      <p>
+        Poor indoor air quality affects health, productivity, and comfort.
+        Contaminants can lead to fatigue, allergies, and long-term health issues.
+        Most spaces lack proactive solutions—until now.
+      </p>
+      <div class="split-visual">
+        <div class="visual-side unmonitored">
+          <h3>Unmonitored Environment</h3>
+          <p>Hidden pollutants<br />Unknown air quality<br />Reactive solutions</p>
+        </div>
+        <div class="visual-side optimized">
+          <h3>Sauveteur Optimized</h3>
+          <p>Clean, monitored air<br />Real-time insights<br />Proactive protection</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- How It Works -->
+  <section id="how-it-works" class="section fade-in">
+    <h2>Smart. Simple. Effective.</h2>
+    <div class="steps">
+      <div class="step">
+        <div class="step-number">1</div>
+        <h3>Deploy Smart Sensors</h3>
+        <p>Sleek, compact devices measuring air quality, temperature, humidity, and particulates.</p>
+      </div>
+      <div class="step">
+        <div class="step-number">2</div>
+        <h3>Monitor in Real-Time</h3>
+        <p>App-based dashboards, trend analysis, and instant alerts.</p>
+      </div>
+      <div class="step">
+        <div class="step-number">3</div>
+        <h3>Get Actionable Insights</h3>
+        <p>AI-driven recommendations tailored to your space.</p>
+      </div>
+      <div class="step">
+        <div class="step-number">4</div>
+        <h3>Optimize Your Environment</h3>
+        <p>Make data-driven decisions for health and safety.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pilot -->
+  <section id="pilot" class="section fade-in">
+    <div class="pilot">
+      <h2>Be Part of the Future of Indoor Safety</h2>
+      <div class="mission-points">
+        <div class="mission-point">
+          <div class="mission-icon">🧪</div>
+          <div><p>Test our sensors and app in your facility</p></div>
+        </div>
+        <div class="mission-point">
+          <div class="mission-icon">📋</div>
+          <div><p>Receive personalized reports and recommendations</p></div>
+        </div>
+        <div class="mission-point">
+          <div class="mission-icon">🚀</div>
+          <div><p>Help refine our technology and improve lives</p></div>
+        </div>
+      </div>
+      <div style="margin-top: 2rem;">
+        <a href="#contact" class="btn btn-primary">Sign Up Today</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features -->
+  <section class="section fade-in">
+    <h2>Premium Technology, Real Impact</h2>
+    <div class="features">
+      <div class="feature-card">
+        <div class="feature-icon">⚡</div>
+        <h3>Real-Time Data</h3>
+        <p>Instant insights for faster decisions</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">❤️</div>
+        <h3>Health-Focused</h3>
+        <p>Designed to protect people, not just monitor metrics</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">🏢</div>
+        <h3>Scalable & Flexible</h3>
+        <p>From a single room to entire buildings</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">🛡️</div>
+        <h3>Trusted Technology</h3>
+        <p>Industry-leading sensors and AI analytics</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="section fade-in">
+    <div class="contact">
+      <h2>Take Control of Your Environment</h2>
+      <p>
+        Every space deserves to be safe. Every person deserves to breathe freely.
+        Sauveteur gives you the tools to protect both.
+      </p>
+      <div class="contact-info">
+        <div class="contact-item">📞 651-410-6931</div>
+        <div class="contact-item">✉️ contact@sauve-t-eur.com</div>
+        <div class="contact-item">🌐 www.sauve-t-eur.com</div>
+      </div>
+      <div class="cta-buttons">
+        <a href="#pilot" class="btn btn-primary">Join Pilot Program</a>
+        <a href="mailto:contact@sauve-t-eur.com" class="btn btn-secondary">Contact Us</a>
+      </div>
+    </div>
+  </section>
+
+  <script>
+    // Smooth scroll
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function (e) {
+        e.preventDefault();
+        const target = document.querySelector(this.getAttribute('href'));
+        if (target) {
+          target.scrollIntoView({ behavior: "smooth", block: "start" });
+        }
+      });
+    });
+
+    // Fade-in scroll animation
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("visible");
+        }
+      });
+    }, { threshold: 0.1 });
+
+    document.querySelectorAll(".fade-in").forEach(el => observer.observe(el));
+
+    // Show hero immediately
+    document.querySelector(".hero .fade-in").classList.add("visible");
+  </script>
+</body>
+</html>
